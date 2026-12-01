@@ -234,7 +234,8 @@ Layout: sidebar ~250px (padding 24/14/18, gap 26 between groups). Content panel 
 - **Filter pill:** height 36, radius pill, 1px `--line`; selected 1.5px `--ink` border, 500; count in `--ink-muted`.
 - **Select / period dropdown:** height 40, radius 12, 1px `--line`, label + double chevron icon (up/down, 12×14, stroke 1.4).
 - **Month switcher:** segmented box 40px, radius 12, ‹ month ›.
-- **KPI card:** padding 20/22, 1px `--line` border, radius 14, gap 10: label 14 `--ink-muted` → value (kpi) → subline 13/18 `--ink-muted` (4px extra above it; no rule, Konrad 2026-11-25). Grid `minmax(200px,1fr)`, gap 12. Every number has one subline that explains it.
+- **Borders:** every card and tile (KPI, gear, chart, bike, panels) uses `--line-soft`; only controls (buttons, inputs, selects, pills) use `--line`. Never mix the two on neighbouring cards (Konrad, 2026-12-01).
+- **KPI card:** padding 20/22, 1px `--line-soft` border, radius 14, gap 10: label 14 `--ink-muted` → value (kpi) → subline 13/18 `--ink-muted` (4px extra above it; no rule, Konrad 2026-11-25). Grid `minmax(200px,1fr)`, gap 12. Every number has one subline that explains it.
 - **Wear bar:** 8px pill on `--track`; fill `linear-gradient(90deg, <colour>99, <colour>)`. Always the gear's own colour, the same as its avatar and sidebar square (Konrad's call: colour = identity, not state). Wear state lives in the status chip and the words ("Nearly done", "Over limit"), not in the bar.
 - **Status chip:** pill, 12–13px 500, line-height 22–26. Neutral `#F2F3F5` / `--ink-muted`, warn `--warn-soft` / `--warn-ink`.
 - **Gear avatar:** circle, 44px on cards, 76px in the detail header, 56px in the modal. Up to 4 chars: brand initial + model initials + model number (Hoka Speedgoat 5 → HS5, Nike Pegasus 41 → NP41, Saucony Endorphin Speed 4 → SES4, Salomon Genesis → SG). 14px initials (12px for 4 chars), 600. Camera badge (20–28px white circle, ring) when there's no photo / to change it.

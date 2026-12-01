@@ -441,6 +441,7 @@ export const pl: Messages = {
       'Spokój bierze się z umiaru: lekkie wagi, dużo miejsca, miękkie obramowania, kolor jako delikatny odcień.',
       'Duże liczby, każda z jedną linią kontekstu pod spodem.',
       'Każdy przedmiot ma jeden kolor wszędzie; kolor nigdy nie jest jego jedynym oznaczeniem.',
+      'Karty i kafelki mają jedno miękkie obramowanie (line-soft); tylko kontrolki używają mocniejszej linii.',
     ],
     colours: 'Kolory',
     coloursHint: 'Zmienne z tokens.css, pliku, który ładuje aplikacja, w obu motywach.',

@@ -1,7 +1,7 @@
 /* Same frame and rhythm as KpiCard, so it sits in the KPI row as its fourth tile. */
 .card {
   padding: 20px 22px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-soft);
   border-radius: var(--radius-tile);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

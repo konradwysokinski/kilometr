@@ -431,6 +431,7 @@ export const en = {
       'Calm comes from restraint: light weights, generous space, soft borders, colour as soft tints.',
       'Big tabular numbers, each with one line of context under it.',
       'Every item of gear keeps one colour everywhere; colour is never its only label.',
+      'Cards and tiles share one soft border (line-soft); only controls use the stronger line.',
     ],
     colours: 'Colours',
     coloursHint: 'Variables from tokens.css, the file the app loads, in both themes.',
